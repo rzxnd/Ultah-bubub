@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffe5ef">
+<title>For My Bubub ♡</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--pink:#f5a9c4;--deep:#c95d88;--ink:#684454;--muted:#9c7183;--cream:#fff9fb;--line:#f5d8e4}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.35;background-image:radial-gradient(#f3b8ce 1px,transparent 1px);background-size:25px 25px;z-index:-1}
+button{font:inherit;cursor:pointer}.serif{font-family:"Playfair Display",serif}.wrap{width:min(1080px,92%);margin:auto}.topbar{position:fixed;top:0;left:0;right:0;z-index:10;padding:14px 4%;display:flex;justify-content:space-between;align-items:center;background:#fff9f2d9;backdrop-filter:blur(12px);border-bottom:1px solid #f7dce7}.brand{font-family:"Playfair Display",serif;font-weight:700;color:var(--deep);font-size:20px}.music-btn{border:1px solid var(--line);background:white;color:var(--deep);padding:9px 14px;border-radius:30px;font-size:13px}
+.hero{min-height:100vh;display:grid;place-items:center;text-align:center;padding:115px 20px 70px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 25%,#fff 0,#fff4f8 45%,#ffe4ef 100%)}
+.hero-inner{max-width:760px;position:relative;z-index:1}.eyebrow{letter-spacing:3px;text-transform:uppercase;color:var(--deep);font-size:11px;font-weight:700}.hero h1{font-size:clamp(48px,9vw,92px);line-height:1.03;margin:18px 0;color:#a94f76}.hero h1 span{color:#e88eaf}.hero p{max-width:520px;margin:0 auto 28px;color:var(--muted);line-height:1.8}.pill{border:0;border-radius:50px;padding:14px 23px;background:var(--deep);color:white;box-shadow:0 10px 25px #d87b9b55;transition:.25s}.pill:hover{transform:translateY(-3px);box-shadow:0 14px 28px #d87b9b66}.float{position:absolute;color:#e99ab8;opacity:.55;animation:drift 6s ease-in-out infinite}.f1{top:18%;left:12%;font-size:38px}.f2{top:27%;right:13%;font-size:25px;animation-delay:1s}.f3{bottom:16%;left:18%;font-size:24px;animation-delay:2s}.f4{bottom:20%;right:17%;font-size:40px;animation-delay:1.5s}@keyframes drift{50%{transform:translateY(-18px) rotate(12deg)}}
+section{padding:88px 0}.section-head{text-align:center;margin-bottom:38px}.kicker{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--deep);font-weight:700}.section-head h2{font:600 clamp(32px,5vw,48px) "Playfair Display",serif;margin:10px 0;color:#a94f76}.section-head p{color:var(--muted);margin:0}
+.letter-area{background:#fff0f6}.letter{max-width:720px;margin:auto;background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(24px,5vw,48px);box-shadow:0 18px 50px #d98ba51c;position:relative}.letter:before{content:"♡";position:absolute;right:24px;top:12px;color:#f2bfd1;font-size:35px}.letter p{line-height:1.95;color:#79586a}.letter .sign{font:600 27px "Playfair Display",serif;color:var(--deep);margin-top:25px}.hidden-letter{display:none}.reveal{display:block;margin:0 auto 22px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.photo{border:8px solid white;background:#fff;border-radius:13px;box-shadow:0 8px 25px #9c61731c;transform:rotate(var(--r));transition:.25s;overflow:hidden}.photo:hover{transform:rotate(0) translateY(-6px)}.photo img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;background:#f9dce7}.photo figcaption{text-align:center;padding:12px 5px 6px;font:17px "Playfair Display",serif;color:#a94f76}
+.reasons{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.reason{background:white;border:1px solid var(--line);border-radius:18px;padding:22px;text-align:center;box-shadow:0 8px 22px #c47a9410}.reason b{display:block;color:var(--deep);font:600 20px "Playfair Display",serif;margin:9px 0}.reason p{font-size:14px;line-height:1.7;color:var(--muted);margin:0}.emoji{font-size:27px}
+.wish-area{background:linear-gradient(150deg,#fff0f6,#ffe2ed)}.cake-wrap{text-align:center}.cake{font-size:105px;filter:drop-shadow(0 12px 12px #c86d8b25);animation:bob 3s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-9px)}}.wish-copy{color:var(--muted);line-height:1.8}.surprise{max-width:620px;margin:30px auto 0;text-align:center}.surprise-box{display:none;margin-top:20px;background:white;border:1px solid var(--line);border-radius:20px;padding:28px;box-shadow:0 12px 35px #bd6d8c20}.surprise-box.show{display:block;animation:pop .5s ease}@keyframes pop{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:scale(1)}}.surprise-box h3{font:600 29px "Playfair Display",serif;color:var(--deep)}
+footer{text-align:center;padding:38px 20px;color:#b17c91;font-size:13px}footer strong{color:var(--deep)}
+.heart{position:fixed;bottom:-30px;z-index:20;pointer-events:none;animation:rise linear forwards;color:#e98bad}@keyframes rise{to{transform:translateY(-110vh) rotate(40deg);opacity:0}}
+.confetti{position:fixed;top:-15px;width:9px;height:14px;z-index:30;pointer-events:none;animation:fall 3s linear forwards}@keyframes fall{to{transform:translateY(110vh) rotate(700deg);opacity:.2}}
+@media(max-width:700px){.gallery{grid-template-columns:repeat(2,1fr)}.reasons{grid-template-columns:1fr}.hero h1{font-size:57px}section{padding:70px 0}.f1{left:5%}.f2{right:5%}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="brand">a little note for you ♡</div><button class="music-btn" id="musicBtn" type="button">♫ Putar musik</button></header>
+<main>
+<section class="hero" id="home">
+  <span class="float f1">♡</span><span class="float f2">✧</span><span class="float f3">୨୧</span><span class="float f4">♡</span>
+  <div class="hero-inner">
+    <div class="eyebrow">a special day for someone special</div>
+    <h1 class="serif">Happy Birthday,<br><span>Bubub nannn!</span> ♡</h1>
+    <p>Hari ini dunia punya alasan ekstra untuk jadi lebih indah: karena seseorang seistimewa bubub acu sedang merayakan hari lahirnya.</p>
+    <button class="pill" onclick="document.querySelector('#letter').scrollIntoView({behavior:'smooth'})">Ada surat kecil untukmu ↓</button>
+  </div>
+</section>
+
+<section class="letter-area" id="letter">
+ <div class="wrap">
+  <div class="section-head"><div class="kicker">open when you're ready</div><h2>To my bbyyy,</h2><p>A little letter, made with lots of love.</p></div>
+  <div class="letter">
+   <button class="pill reveal" id="letterBtn">Buka suratmu 💌</button>
+   <div class="hidden-letter" id="letterText">
+    <p>Happy birthday, Bubub sayanggg! ♡</p>
+    <p>Semoga di umur kamu yang ke 20  ini, hal-hal baik selalu menyertai hari-hari kamu. Semoga kamu semakin bahagia, sehat, dikelilingi orang-orang yang tulus, dan semua mimpi kecil maupun besar kamu satu per satu bisa terwujud (Sutradara profesional, aamiin).</p>
+    <p>Terima kasih sudah hadir dan membuat hari-hariku penuh warna setiap harinya. Aku mungkin ga selalu punya kata-kata paling indah, tapi aku harap kamu selalu tau kalo kamu berharga, kamu pantas dicintai, dan kehadiran kamu berarti banyak buat aku, dan orang sekitar kamu.</p>
+    <p>Kalau suatu hari dunia terasa berat, jangan lupa istirahat, ya bub. Kamu nggak harus selalu kuat. Aku mw terus jadi salah satu tempat ternyaman buat kamu cerita, ketawa, dan jadi diri sendiri.</p>
+    <p>Enjoy your special day, bbyyy. Make a wish, smile a lot, and remember that someone is cheering for you today and every day. I love you! ♡</p>
+    <div class="sign">With all my love, always ♡</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="memories">
+ <div class="wrap">
+  <div class="section-head"><div class="kicker">little moments, big feelings</div><h2>Our little memories</h2></div>
+  <div class="gallery">
+   <figure class="photo" style="--r:-2deg"><img src="assets/photos/photo1.jpg" alt="Kenangan pertama" onerror="this.src='https://placehold.co/600x750/ffe1ec/b65f83?text=Our+Photo+1'"><figcaption>my favorite moment ♡</figcaption></figure>
+   <figure class="photo" style="--r:2deg"><img src="assets/photos/photo2.jpg" alt="Kenangan kedua" onerror="this.src='https://placehold.co/600x750/ffeaf1/b65f83?text=Our+Photo+2'"><figcaption>you & me</figcaption></figure>
+   <figure class="photo" style="--r:-1deg"><img src="assets/photos/photo3.jpg" alt="Kenangan ketiga" onerror="this.src='https://placehold.co/600x750/ffdae8/b65f83?text=Our+Photo+3'"><figcaption>one for the books</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section style="background:#fff4f8">
+ <div class="wrap">
+  <div class="section-head"><div class="kicker">just a few of them</div><h2>Reasons I adore you</h2><p>Dan masih banyak alasan lainnya yang nggak akan cukup ditulis di sini.</p></div>
+  <div class="reasons">
+   <article class="reason"><div class="emoji">🌷</div><b>Your kind heart</b><p>Karena caramu peduli ke sekitar kamu selalu bikin aku amaze, kagum. I'm proud of u!</p></article>
+   <article class="reason"><div class="emoji">☀️</div><b>Your smile, Your voice</b><p>Senyuman kamu, suara kamu itu makanan favorit aku setiap hari, muehehe.</p></article>
+   <article class="reason"><div class="emoji">🧸</div><b>Being you</b><p>Gaperlu jadi orang lain. Kamu, apa adanya, jadi diri sendiri<3.</p></article>
+  </div>
+ </div>
+</section>
+
+<section class="wish-area" id="wish">
+ <div class="wrap cake-wrap">
+  <div class="section-head"><div class="kicker">make a wish, bbyyy</div><h2>One more little surprise...</h2><p class="wish-copy">Tutup mata bentar, pikirin satu harapan, lalu klik tombol di bawah ini.</p></div>
+  <div class="cake">🎂</div>
+  <button class="pill" id="wishBtn">I made a wish! ✨</button>
+  <div class="surprise-box" id="surpriseBox">
+   <div style="font-size:42px">💗🌟💗</div>
+   <h3>Surprise, my birthday girl!</h3>
+   <p>Semoga semua doa baik memelukmu satu per satu. Kalau aku boleh punya dua harapan, semoga kita punya lebih banyak cerita indah buat dikenang bersama, dan kita bisa sering ketemu:(.</p>
+   <p><strong>You deserve all the happiness in the universe. Happy birthday, Bubub! ♡</strong></p>
+  </div>
+ </div>
+</section>
+</main>
+<footer>Made with <strong>♡</strong> especially for Bubub &nbsp;·&nbsp; always your biggest fan, nannn a.k.a naskun</footer>
+<audio id="bgMusic" loop preload="none"><source src="assets/music/our-song.mp3" type="audio/mpeg"></audio>
+<script>
+const music=document.getElementById('bgMusic'), musicBtn=document.getElementById('musicBtn');
+musicBtn.addEventListener('click',async()=>{try{if(music.paused){await music.play();musicBtn.textContent='Ⅱ Jeda musik'}else{music.pause();musicBtn.textContent='♫ Putar musik'}}catch(e){alert('Tambahkan file lagu bernama our-song.mp3 ke folder assets/music terlebih dahulu.')}})
+document.getElementById('letterBtn').addEventListener('click',()=>{document.getElementById('letterText').classList.toggle('hidden-letter');document.getElementById('letterBtn').textContent=document.getElementById('letterText').classList.contains('hidden-letter')?'Buka suratmu 💌':'Tutup surat ♡'})
+function confetti(){const colors=['#f4a6c2','#ffd166','#c9a0dc','#ff8fab','#fff'];for(let i=0;i<95;i++){const el=document.createElement('i');el.className='confetti';el.style.left=Math.random()*100+'vw';el.style.background=colors[Math.floor(Math.random()*colors.length)];el.style.animationDelay=Math.random()*.8+'s';el.style.animationDuration=2+Math.random()*2+'s';document.body.appendChild(el);setTimeout(()=>el.remove(),4500)}}
+document.getElementById('wishBtn').addEventListener('click',()=>{document.getElementById('surpriseBox').classList.add('show');confetti();document.getElementById('wishBtn').textContent='Your wish is on its way ♡';document.getElementById('wishBtn').disabled=true})
+setInterval(()=>{const h=document.createElement('span');h.className='heart';h.textContent=['♡','♥','✧'][Math.floor(Math.random()*3)];h.style.left=Math.random()*100+'vw';h.style.fontSize=12+Math.random()*20+'px';h.style.animationDuration=5+Math.random()*5+'s';document.body.appendChild(h);setTimeout(()=>h.remove(),10000)},1400)
+</script>
+</body></html>
